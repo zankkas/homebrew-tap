@@ -3,8 +3,8 @@ class Capstan < Formula
 
   desc "Runner-agnostic safety and ops for AI coding agents"
   homepage "https://github.com/zankkas/capstan"
-  url "https://github.com/zankkas/capstan/archive/refs/tags/v2.0.2.tar.gz"
-  sha256 "8458897b11459be68f15f6c6f27e05eff56dcc5d25a546ec10606536bbecd59d"
+  url "https://github.com/zankkas/capstan/archive/refs/tags/v2.2.0.tar.gz"
+  sha256 "cd44cbe680c9807b47db0d3561f01f851ba4c47bb1da52654ddcb8f487da0e83"
   license "MIT"
 
   depends_on "python@3.12"
